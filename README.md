@@ -130,7 +130,7 @@ The application follows a role-based access control approach to ensure that user
 ## 6. Project Structure
 
 ```text
-itsm-service-desk/
+enterprise-it-service-desk/
 │
 ├── frontend/
 │   ├── public/
@@ -183,12 +183,12 @@ Install the following software before running the application:
 
 ### Step 1: Clone the Repository
 
-```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd itsm-service-desk
-```
+Open PowerShell and run:
 
-Replace the placeholder with your actual GitHub repository URL after publishing.
+```powershell
+git clone https://github.com/saurabhshie/enterprise-it-service-desk.git
+cd enterprise-it-service-desk
+```
 
 ### Step 2: Configure PostgreSQL
 
@@ -222,7 +222,7 @@ MAIL_PASSWORD=<YOUR_EMAIL_APP_PASSWORD>
 FRONTEND_URL=http://localhost:5173
 ```
 
-Do not commit actual passwords, secrets, or credentials to GitHub.
+**Important:** Replace the placeholder values with your own environment variables. Never commit actual passwords, secrets, or credentials to GitHub.
 
 ### Step 4: Run the Backend
 
