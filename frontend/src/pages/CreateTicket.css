@@ -1,0 +1,252 @@
+
+.create-ticket-page {
+  width: 100%;
+  padding: 28px;
+  color: #172b4d;
+}
+
+.create-ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.back-dashboard-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #64748b;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.back-dashboard-link:hover {
+  color: #2563eb;
+}
+
+.create-ticket-header h1 {
+  font-size: 27px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.create-ticket-header p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+.create-ticket-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: #e8f1ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-ticket-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf1;
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 850px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.create-ticket-card-heading {
+  margin-bottom: 26px;
+}
+
+.create-ticket-card-heading h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+  font-weight: 700;
+}
+
+.create-ticket-card-heading p {
+  font-size: 13px;
+  color: #8492a6;
+  margin: 0;
+}
+
+.ticket-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+  flex: 1;
+}
+
+.ticket-form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.ticket-form-group input,
+.ticket-form-group textarea,
+.ticket-form-group select {
+  width: 100%;
+  border: 1px solid #dce3ed;
+  background: #fbfcfe;
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #24344d;
+  font-family: inherit;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.ticket-form-group input:focus,
+.ticket-form-group textarea:focus,
+.ticket-form-group select:focus {
+  border-color: #4c8df6;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.10);
+}
+
+.ticket-form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.ticket-form-group input::placeholder,
+.ticket-form-group textarea::placeholder {
+  color: #a0aec0;
+}
+
+.ticket-form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.ticket-form-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #f0f6ff;
+  color: #47658f;
+  border-radius: 9px;
+  padding: 13px;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 5px 0 25px;
+}
+
+.ticket-form-note svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ticket-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  border-top: 1px solid #edf0f5;
+  padding-top: 22px;
+}
+
+.ticket-cancel-btn,
+.ticket-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 9px;
+  padding: 11px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ticket-cancel-btn {
+  background: #ffffff;
+  color: #64748b;
+  border: 1px solid #dce3ed;
+}
+
+.ticket-cancel-btn:hover {
+  background: #f8fafc;
+}
+
+.ticket-submit-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.ticket-submit-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.ticket-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ticket-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.ticket-alert svg {
+  flex-shrink: 0;
+}
+
+.ticket-success {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.ticket-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+@media (max-width: 650px) {
+  .create-ticket-page {
+    padding: 18px;
+  }
+
+  .create-ticket-header h1 {
+    font-size: 22px;
+  }
+
+  .create-ticket-card {
+    padding: 20px;
+  }
+
+  .ticket-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .create-ticket-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .ticket-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .ticket-cancel-btn,
+  .ticket-submit-btn {
+    width: 100%;
+  }
+}

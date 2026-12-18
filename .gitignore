@@ -1,0 +1,75 @@
+# ==============================
+# Java / Maven / Spring Boot
+# ==============================
+**/target/
+*.class
+*.jar
+*.war
+*.log
+
+# ==============================
+# React / Node.js / Vite
+# ==============================
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# Environment and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-secret.properties
+
+# ==============================
+# IDE configuration
+# ==============================
+**/.idea/
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.swp
+# ==============================
+# Application uploads and attachments
+# ==============================
+**/uploads/
+**/attachments/
+
+# ==============================
+# Environment-specific configuration
+# ==============================
+**/application-dev.properties
+**/application-prod.properties
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# Frontend environment files
+# ==============================
+**/.env
+**/.env.*
+!**/.env.example

@@ -1,0 +1,713 @@
+
+/* =====================================
+   HELPDESK PREMIUM REGISTRATION PAGE
+===================================== */
+
+/* Registration card */
+
+.register-form-container {
+  width: 100%;
+  max-width: 510px;
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  padding: 18px 38px;
+
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 25px 70px rgba(41, 67, 130, 0.12),
+    0 5px 20px rgba(41, 67, 130, 0.05);
+}
+
+/* Form section alignment */
+
+.login-form-section {
+  padding: 12px 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Heading */
+
+.register-form-container .login-small-logo {
+  margin-bottom: 8px;
+}
+
+.register-form-container .login-heading {
+  margin-bottom: 10px;
+}
+
+.register-form-container .login-heading h1 {
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.register-form-container .login-heading p {
+  font-size: 13px;
+}
+
+/* Registration form */
+
+.register-form {
+  gap: 8px;
+}
+
+.register-form .form-group {
+  margin-bottom: 0;
+}
+
+.register-form .form-group label {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.register-form .login-input-wrapper {
+  min-height: 42px;
+}
+
+.register-form .login-input-wrapper input {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Registration button */
+
+.register-form .login-submit-button {
+  margin-top: 5px;
+  width: 100%;
+  min-height: 46px;
+}
+
+/* Footer */
+
+.register-form-container .login-register-link {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.register-form-container .login-security-note {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+
+/* =========================================
+   FLOATING 3D GLASS RINGS ANIMATION
+========================================= */
+
+.registration-animation {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 70% 45%,
+      rgba(14, 116, 144, 0.30),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 25% 75%,
+      rgba(37, 99, 235, 0.25),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #06152e,
+      #0b2544 55%,
+      #07172e
+    );
+}
+
+/* Atmospheric glow */
+
+.ring-atmosphere {
+  position: absolute;
+  inset: -20%;
+
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(34, 211, 238, 0.13),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(59, 130, 246, 0.18),
+      transparent 30%
+    );
+
+  animation: ringAtmosphere 12s ease-in-out infinite alternate;
+}
+
+/* Ring scene */
+
+.ring-scene {
+  position: absolute;
+  inset: 0;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+/* Individual rings */
+
+.ring-object {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+
+  border: 2px solid rgba(103, 232, 249, 0.65);
+
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      rgba(255, 255, 255, 0.22),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 70% 75%,
+      rgba(34, 211, 238, 0.10),
+      transparent 45%
+    );
+
+  box-shadow:
+    0 0 15px rgba(34, 211, 238, 0.45),
+    inset 0 0 25px rgba(34, 211, 238, 0.16),
+    0 0 60px rgba(14, 165, 233, 0.16);
+
+  backdrop-filter: blur(2px);
+  transform-style: preserve-3d;
+}
+
+/* Ring reflections */
+
+.ring-object::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow:
+    inset 0 0 20px rgba(255, 255, 255, 0.08);
+}
+
+.ring-object::after {
+  content: "";
+  position: absolute;
+
+  width: 45%;
+  height: 8px;
+  top: 12%;
+  left: 28%;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.65);
+  filter: blur(9px);
+}
+
+/* Ring positions */
+
+.ring-one {
+  width: 330px;
+  height: 330px;
+  top: 12%;
+  left: 12%;
+
+  animation: ringFloatOne 13s ease-in-out infinite;
+}
+
+.ring-two {
+  width: 230px;
+  height: 230px;
+  top: 48%;
+  left: 58%;
+
+  border-color: rgba(94, 234, 212, 0.7);
+
+  box-shadow:
+    0 0 18px rgba(45, 212, 191, 0.45),
+    inset 0 0 28px rgba(45, 212, 191, 0.18),
+    0 0 55px rgba(20, 184, 166, 0.2);
+
+  animation: ringFloatTwo 16s ease-in-out infinite;
+}
+
+.ring-three {
+  width: 150px;
+  height: 150px;
+  top: 18%;
+  left: 66%;
+
+  border-color: rgba(96, 165, 250, 0.65);
+
+  animation: ringFloatThree 11s ease-in-out infinite;
+}
+
+.ring-four {
+  width: 110px;
+  height: 110px;
+  top: 72%;
+  left: 22%;
+
+  border-color: rgba(125, 211, 252, 0.65);
+
+  animation: ringFloatFour 14s ease-in-out infinite;
+}
+
+/* Inner glass rings */
+
+.ring-inner {
+  position: absolute;
+  inset: 28%;
+
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow:
+    0 0 18px rgba(56, 189, 248, 0.25),
+    inset 0 0 18px rgba(56, 189, 248, 0.15);
+}
+
+/* Ambient light */
+
+.ring-light {
+  position: absolute;
+
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+
+  filter: blur(85px);
+  opacity: 0.35;
+
+  animation: ringLightPulse 9s ease-in-out infinite alternate;
+}
+
+.ring-light-one {
+  top: 15%;
+  left: 5%;
+
+  background: rgba(14, 165, 233, 0.35);
+}
+
+.ring-light-two {
+  bottom: 0;
+  right: 0;
+
+  background: rgba(20, 184, 166, 0.30);
+
+  animation-delay: 2s;
+}
+
+/* Background depth */
+
+.ring-depth {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    110deg,
+    rgba(2, 6, 23, 0.18),
+    transparent 45%,
+    rgba(2, 6, 23, 0.25)
+  );
+}
+
+
+/* =========================================
+   RING ANIMATIONS
+========================================= */
+
+@keyframes ringFloatOne {
+  0%, 100% {
+    transform:
+      translate3d(0, 0, 0)
+      rotateX(58deg)
+      rotateY(-18deg)
+      rotateZ(0deg);
+  }
+
+  50% {
+    transform:
+      translate3d(35px, -30px, 45px)
+      rotateX(72deg)
+      rotateY(12deg)
+      rotateZ(35deg);
+  }
+}
+
+@keyframes ringFloatTwo {
+  0%, 100% {
+    transform:
+      translate3d(0, 0, 0)
+      rotateX(68deg)
+      rotateY(20deg)
+      rotateZ(0deg);
+  }
+
+  50% {
+    transform:
+      translate3d(-35px, 25px, 35px)
+      rotateX(48deg)
+      rotateY(-25deg)
+      rotateZ(-45deg);
+  }
+}
+
+@keyframes ringFloatThree {
+  0%, 100% {
+    transform:
+      translate3d(0, 0, 0)
+      rotateX(55deg)
+      rotateY(-25deg)
+      rotateZ(0deg);
+  }
+
+  50% {
+    transform:
+      translate3d(-20px, 30px, 25px)
+      rotateX(75deg)
+      rotateY(20deg)
+      rotateZ(90deg);
+  }
+}
+
+@keyframes ringFloatFour {
+  0%, 100% {
+    transform:
+      translate3d(0, 0, 0)
+      rotateX(65deg)
+      rotateY(15deg)
+      rotateZ(0deg);
+  }
+
+  50% {
+    transform:
+      translate3d(25px, -20px, 20px)
+      rotateX(45deg)
+      rotateY(-20deg)
+      rotateZ(-70deg);
+  }
+}
+
+@keyframes ringAtmosphere {
+  from {
+    transform: scale(1) rotate(0deg);
+  }
+
+  to {
+    transform: scale(1.12) rotate(8deg);
+  }
+}
+
+@keyframes ringLightPulse {
+  from {
+    opacity: 0.2;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 0.45;
+    transform: scale(1.15);
+  }
+}
+
+
+/* =========================================
+   PREMIUM PASSWORD STRENGTH INDICATOR
+========================================= */
+
+.password-strength-container {
+  margin-top: 12px;
+  padding: 14px;
+
+  border: 1px solid #e2eaf4;
+  border-radius: 13px;
+
+  background: linear-gradient(
+    135deg,
+    #f8fbff,
+    #f1f7ff
+  );
+}
+
+/* Strength heading */
+
+.password-strength-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 11px;
+
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Strength badges */
+
+.strength-label {
+  padding: 5px 11px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.strength-weak {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.strength-fair {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.strength-good {
+  color: #075985;
+  background: #e0f2fe;
+}
+
+.strength-strong {
+  color: #166534;
+  background: #dcfce7;
+}
+
+/* Strength progress bars */
+
+.password-strength-bars {
+  display: flex;
+  gap: 6px;
+
+  margin-bottom: 13px;
+}
+
+.strength-bar {
+  flex: 1;
+  height: 5px;
+
+  border-radius: 10px;
+  background: #dce4ee;
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.strength-bar-weak {
+  background: #ef4444;
+
+  box-shadow:
+    0 0 6px rgba(239, 68, 68, 0.25);
+}
+
+.strength-bar-fair {
+  background: #f59e0b;
+}
+
+.strength-bar-good {
+  background: #0ea5e9;
+}
+
+.strength-bar-strong {
+  background: #16a34a;
+
+  box-shadow:
+    0 0 7px rgba(22, 163, 74, 0.2);
+}
+
+/* Password requirement layout */
+
+.password-rules {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 9px 8px;
+}
+
+/* All requirements - readable dark text */
+
+.password-rule {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #475569;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+
+  transition: color 0.25s ease;
+}
+
+/* Requirement status icon */
+
+.password-rule span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+
+  color: #475569;
+  background: #e2e8f0;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* Completed requirements */
+
+.password-rule.valid {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.password-rule.valid span {
+  color: #ffffff;
+  background: #16a34a;
+
+  box-shadow:
+    0 2px 6px rgba(22, 163, 74, 0.2);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .register-form-container {
+    max-width: 480px;
+    max-height: none;
+
+    padding: 25px 24px;
+    margin: 15px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-form-container {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  .register-form-container .login-heading h1 {
+    font-size: 24px;
+  }
+
+  .password-rules {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================
+   ACCESSIBILITY - REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .registration-animation *,
+  .registration-animation *::before,
+  .registration-animation *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+/* =====================================
+   CONFIRM PASSWORD VALIDATION
+===================================== */
+
+.password-match-message {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.password-match-message.valid {
+  color: #16a34a;
+}
+
+.password-match-message.invalid {
+  color: #dc2626;
+}
+
+/* =====================================
+   REGISTRATION FORM ERROR MESSAGES
+===================================== */
+
+.form-error-message {
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 7px;
+  margin-bottom: 0;
+  line-height: 1.4;
+  animation: errorFadeIn 0.2s ease;
+}
+
+@keyframes errorFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.registration-api-message {
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.registration-api-message.error {
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.registration-api-message.success {
+  color: #15803d;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.login-submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
